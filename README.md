@@ -56,17 +56,31 @@ Agar loyiha PC/konsol PUBG uchun moslashtirilsa, KRAFTON API’sidan foydalanish
 3. Foydali endpointlar: `/shards/steam/players?filter[playerNames]=...`, `/players/{id}/seasons`, `/players/{id}/stats`, `/matches/{id}`, `/players/{id}/weaponmastery`.
 4. Inventory/skinlar bu API’da ham yo‘q — ular uchun rasmiy manba mavjud emas.
 
+## Internetda joylashuvi (GitHub Pages)
+
+- **Rasmiy manzil:** <https://isomitdinovsuhrob22-del.github.io/pubg-tracker-uz/>
+- **Repozitoriy:** <https://github.com/isomitdinovsuhrob22-del/pubg-tracker-uz> (`main` branch, ildiz papkasi)
+- Sayt GitHub serverlarida turadi — **kompyuter o‘chgan bo‘lsa ham** brauzerdan ochiladi.
+- Qidiruv tizimlari uchun tayyorlangan: `robots.txt`, `sitemap.xml`, JSON-LD (schema.org), Open Graph/Twitter kartochkalari (`assets/og-image.jpg`), `canonical` havola, `noscript` matni va IndexNow kaliti (`5d0fb915547cdbccc9c5b47daa0e2a96.txt`). `index.html` ichida haqiqiy manzil yozilgan.
+- **Yangilash:** `main` branchga o‘zgargan fayllarni yuklash (yoki repo ichida to‘g‘ridan-to‘g‘ri tahrirlash) kifoya — GitHub Pages saytni avtomatik qayta nashr qiladi (1–2 daqiqa).
+- Agar sayt boshqa manzilga (masalan, o‘z domeningizga) ko‘chirilsa, `index.html` dagi `https://isomitdinovsuhrob22-del.github.io/pubg-tracker-uz` manzilini va `robots.txt`/`sitemap.xml` ni yangilang.
+
 ## Loyiha tuzilishi
 
 ```
 pubg-tracker/
-├─ index.html          # sahifa tuzilishi + hero SVG illyustratsiya
+├─ index.html          # sahifa tuzilishi + hero SVG illyustratsiya + SEO meta/JSON-LD
 ├─ css/style.css       # barcha uslublar, animatsiyalar, responsiv
 ├─ js/data.js          # demo ma’lumotlar generatori (almashtirish nuqtasi)
 ├─ js/app.js           # qidiruv, render, filtrlar, animatsiyalar
 ├─ assets/favicon.svg  # sayt ikonkasi
 ├─ assets/owner.jpg    # account egasi avatari (skrinshotdan kesilgan, faqat profil avatarida)
 ├─ assets/owner-portrait.jpg # egasining to‘liq surati (animatsiyali portret bo‘limida)
+├─ assets/og-image.jpg # ijtimoiy tarmoqlar uchun 1200×630 muqova rasmi
+├─ robots.txt          # qidiruv robotlari uchun ruxsat + sitemap havolasi
+├─ sitemap.xml         # sayt xaritasi
+├─ 5d0fb915547cdbccc9c5b47daa0e2a96.txt # IndexNow kaliti (Bing/Yandex uchun)
+├─ .nojekyll           # GitHub Pages Jekyll’siz nashr qilishi uchun
 ├─ server.js           # kutubxonasiz statik server
 ├─ package.json
 └─ README.md
