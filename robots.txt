@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://isomitdinovsuhrob22-del.github.io/pubg-tracker-uz/sitemap.xml
